@@ -1,9 +1,9 @@
-theme = "dark:Kanagawa Wave,light:Builtin Solarized Light"
+theme = "dark:Kanagawa Wave,light:Melange Light"
 font-family = IosevkaTerm Nerd Font Mono
 font-feature = "-calt, -liga, -dlig"
-font-size = 20
-background-opacity = 0.8
-background-blur = true
+font-size = 18
+background-opacity = 0
+background-blur = macos-glass-regular
 keybind = global:ctrl+alt+shift+super+grave_accent=toggle_quick_terminal
 confirm-close-surface = false
 link-url = true

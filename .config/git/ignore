@@ -22,4 +22,10 @@ Session.vim
 .augment*
 .codex*
 .pi*
+.agent*
 .workmux.yaml
+fnox.local.toml
+.codegraph*
+# typos lsp
+typos.toml
+.playwright-mcp/
