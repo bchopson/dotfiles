@@ -11,6 +11,7 @@ tags.temp
 .mise.toml
 .mise.local.toml
 mise.local.toml
+mise.local.lock
 .nvmrc
 *.bak
 .junk-drawer/
@@ -23,9 +24,13 @@ Session.vim
 .codex*
 .pi*
 .agent*
+.omp*
+.rig/
 .workmux.yaml
 fnox.local.toml
 .codegraph*
 # typos lsp
 typos.toml
 .playwright-mcp/
+
+**/.claude/settings.local.json

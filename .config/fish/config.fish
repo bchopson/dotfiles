@@ -54,6 +54,10 @@ function multicd
 end
 abbr --add dotdot --regex '^\.\.+$' --function multicd
 
+function nnr -a agent
+    nono run --allow-cwd --profile $agent -- $agent $argv[2..-1]
+end
+
 if test (uname) != Darwin
     alias fd=fdfind
 end
