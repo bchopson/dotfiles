@@ -34,3 +34,6 @@ typos.toml
 .playwright-mcp/
 
 **/.claude/settings.local.json
+
+# Local Rex project sessions
+rex.lua
