@@ -30,7 +30,6 @@ abbr -a gdh 'git diff HEAD^'
 abbr -a gdft 'git -c diff.external=difft diff'
 abbr -a gbv 'git branch -v --sort=-committerdate'
 abbr -a gprv 'gh pr view --web'
-abbr -a tl 'tmuxp load -y'
 abbr -a opr 'op run --'
 abbr -a oprn 'op run --no-masking --'
 abbr -a myip 'ipconfig getifaddr en0'
@@ -58,6 +57,10 @@ function nnr -a agent
     nono run --allow-cwd --profile $agent -- $agent $argv[2..-1]
 end
 
+function notify
+    printf '\e]7501;state=done\a'
+end
+
 if test (uname) != Darwin
     alias fd=fdfind
 end
@@ -73,12 +76,4 @@ COMPLETE=fish jj | source
 
 if status is-interactive
     atuin init fish --disable-up-arrow | source
-    # Start tmux automatically if not already inside a tmux session
-    if not set -q TMUX
-        if tmux has-session
-            tmux attach-session
-        else
-            tmux new-session
-        end
-    end
 end

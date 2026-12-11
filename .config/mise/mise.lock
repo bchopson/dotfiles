@@ -49,12 +49,6 @@ url = "https://github.com/jdx/fnox/releases/download/v1.42.0/fnox-x86_64-pc-wind
 signer = "sigstore-oidc:https://github.com/jdx/fnox/.github/workflows/release.yml"
 repository_ids = { repository = "1078762196" }
 
-[[tools."npm:@colbymchenry/codegraph"]]
-version = "1.6.2"
-aube = { path = "locks/npm-colbymchenry-codegraph/1.6.2", digest = "sha256:6a5a95b419c06b37235ef3a09812968a90078c811189c3b6104af0ac46014745" }
-backend = "npm:@colbymchenry/codegraph"
-specifiers = ["latest"]
-
 [[tools."npm:hrvst-cli"]]
 version = "3.0.0"
 aube = { path = "locks/npm-hrvst-cli/3.0.0", digest = "sha256:152f1b220714bfb4047710e5dbf7a1cbaf612be2961c20cd4633fd0c48b96957" }
@@ -66,6 +60,40 @@ version = "1.64.1"
 aube = { path = "locks/npm-playwright/1.64.1", digest = "sha256:b8bb6c2f562b2387bdbb9eab0dc940745237adb2e6d7a8b6ff6cd54508cac123" }
 backend = "npm:playwright"
 specifiers = ["latest"]
+
+[[tools.pitchfork]]
+version = "2.37.0"
+backend = "packslip:github.com/jdx/pitchfork"
+specifiers = ["latest"]
+unsupported_platforms = [
+    "linux-arm64-musl",
+    "linux-x64-musl",
+    "macos-x64",
+]
+
+[tools.pitchfork."platforms.linux-arm64"]
+checksum = "sha256:485ba152a23827e294b71823f82c569671106c88f922cf36a120cef62b8d3213"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-aarch64-unknown-linux-gnu.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
+repository_ids = { repository = "899500793" }
+
+[tools.pitchfork."platforms.linux-x64"]
+checksum = "sha256:23d37cd1d64ec790ff0f4eb76891016337964b09cede5640980af558ab33d455"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-x86_64-unknown-linux-gnu.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
+repository_ids = { repository = "899500793" }
+
+[tools.pitchfork."platforms.macos-arm64"]
+checksum = "sha256:5bc92ada4d1e6c2055b73929ddf1eb8f2cbef9ff6d303555ca244be5310bfa41"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-aarch64-apple-darwin.tar.gz"
+signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
+repository_ids = { repository = "899500793" }
+
+[tools.pitchfork."platforms.windows-x64"]
+checksum = "sha256:f5c4dc322593d8b345023a0c2605eb38ecfbacbd1eac4b7caff82def882065e0"
+url = "https://github.com/jdx/pitchfork/releases/download/v2.37.0/pitchfork-x86_64-pc-windows-msvc.zip"
+signer = "sigstore-oidc:https://github.com/jdx/pitchfork/.github/workflows/release.yml"
+repository_ids = { repository = "899500793" }
 
 [[tools.watchexec]]
 version = "2.8.0"
